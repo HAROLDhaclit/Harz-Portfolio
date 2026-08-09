@@ -211,12 +211,23 @@ nav a:hover {
 }
 
 @media (max-width: 600px) {
+    .left {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        justify-content: center;
+        align-items: center;
+    }
+
     .img-home {
         position: relative;
         top: auto;
         left: auto;
+        right: auto;
         width: 80%;
         height: auto;
+        margin: 0 auto;
     }
 
     .textp,
@@ -224,7 +235,11 @@ nav a:hover {
     .ptext {
         position: relative;
         top: auto;
-        right: auto;
         left: auto;
+        right: auto;
+        bottom: auto;
+        width: 90%;
+        margin: 20px auto;
+        text-align: center;
     }
 }
